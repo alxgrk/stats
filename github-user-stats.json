@@ -9,12 +9,12 @@
   "twitterUsername": null,
   "websiteUrl": null,
   "createdAt": "2016-02-13T14:47:28Z",
-  "repoViews": 2038,
-  "linesOfCodeChanged": 4414733,
-  "linesAdded": 2967223,
-  "linesDeleted": 1447510,
-  "commitCount": 1560,
-  "totalCommits": 3771,
+  "repoViews": 2080,
+  "linesOfCodeChanged": 4415799,
+  "linesAdded": 2967769,
+  "linesDeleted": 1448030,
+  "commitCount": 1561,
+  "totalCommits": 3772,
   "totalPullRequests": 83,
   "totalPullRequestReviews": 666,
   "codeByteTotal": 434479952,
@@ -382,14 +382,14 @@
   "repositoriesContributedTo": 3,
   "discussionsStarted": 0,
   "discussionsAnswered": 0,
-  "totalContributions": 6137,
+  "totalContributions": 6138,
   "contributionStats": {
     "longestStreak": 760,
-    "currentStreak": 21,
+    "currentStreak": 22,
     "mostActiveDay": "Monday",
     "averagePerDay": 1.54,
     "averagePerWeek": 10.78,
-    "averagePerMonth": 46.21,
+    "averagePerMonth": 46.2,
     "monthlyBreakdown": [
       {
         "month": "2016-02",
@@ -913,7 +913,11 @@
       },
       {
         "month": "2026-12",
-        "contributions": 30
+        "contributions": 31
+      },
+      {
+        "month": "2027-01",
+        "contributions": 0
       }
     ],
     "yearlyBreakdown": [
@@ -959,7 +963,11 @@
       },
       {
         "year": "2026",
-        "contributions": 738
+        "contributions": 739
+      },
+      {
+        "year": "2027",
+        "contributions": 0
       }
     ],
     "peakDay": {
@@ -974,9 +982,9 @@
     "archivedRepos": 17,
     "forkedRepos": 63,
     "originalRepos": 107,
-    "activeRepos": 41,
+    "activeRepos": 2,
     "reposWithStars": 58,
-    "reposCreatedThisYear": 10,
+    "reposCreatedThisYear": 0,
     "averageStarsPerRepo": 896.6
   },
   "computedStats": {
@@ -986,9 +994,9 @@
     "archivedRepos": 17,
     "forkedRepos": 63,
     "originalRepos": 107,
-    "activeRepos": 41,
+    "activeRepos": 2,
     "reposWithStars": 58,
-    "reposCreatedThisYear": 10,
+    "reposCreatedThisYear": 0,
     "averageStarsPerRepo": 896.6,
     "languageCount": 59,
     "primaryLanguage": "Java",
@@ -997,62 +1005,62 @@
       {
         "languageName": "Java",
         "color": "#b07219",
-        "value": 127347166,
-        "percentage": 43.33
-      },
-      {
-        "languageName": "C",
-        "color": "#555555",
-        "value": 71786383,
-        "percentage": 24.42
-      },
-      {
-        "languageName": "TypeScript",
-        "color": "#3178c6",
-        "value": 37541289,
-        "percentage": 12.77
-      },
-      {
-        "languageName": "JavaScript",
-        "color": "#f1e05a",
-        "value": 12483187,
-        "percentage": 4.25
-      },
-      {
-        "languageName": "C++",
-        "color": "#f34b7d",
-        "value": 8890404,
-        "percentage": 3.02
-      },
-      {
-        "languageName": "Ruby",
-        "color": "#701516",
-        "value": 8392284,
-        "percentage": 2.86
+        "value": 3921692,
+        "percentage": 62.28
       },
       {
         "languageName": "Go",
         "color": "#00ADD8",
-        "value": 8109852,
-        "percentage": 2.76
+        "value": 1571433,
+        "percentage": 24.95
       },
       {
-        "languageName": "Shell",
-        "color": "#89e051",
-        "value": 3163784,
-        "percentage": 1.08
+        "languageName": "TypeSpec",
+        "color": "#4A3665",
+        "value": 415912,
+        "percentage": 6.6
       },
       {
-        "languageName": "HTML",
-        "color": "#e34c26",
-        "value": 2923504,
-        "percentage": 0.99
+        "languageName": "Kotlin",
+        "color": "#A97BFF",
+        "value": 212183,
+        "percentage": 3.37
       },
       {
-        "languageName": "Python",
-        "color": "#3572A5",
-        "value": 1759324,
-        "percentage": 0.6
+        "languageName": "JavaScript",
+        "color": "#f1e05a",
+        "value": 87612,
+        "percentage": 1.39
+      },
+      {
+        "languageName": "PLpgSQL",
+        "color": "#336790",
+        "value": 29617,
+        "percentage": 0.47
+      },
+      {
+        "languageName": "Makefile",
+        "color": "#427819",
+        "value": 22286,
+        "percentage": 0.35
+      },
+      {
+        "languageName": "TypeScript",
+        "color": "#3178c6",
+        "value": 14943,
+        "percentage": 0.24
+      },
+      {
+        "languageName": "CSS",
+        "color": "#663399",
+        "value": 10081,
+        "percentage": 0.16
+      },
+      {
+        "languageName": "Handlebars",
+        "color": "#f7931e",
+        "value": 5518,
+        "percentage": 0.09
       }
     ],
     "totalTopics": 186,
@@ -1326,23 +1334,23 @@
       "workflows",
       "zeebe"
     ],
-    "contributionsThisYear": 738,
-    "contributionsLastYear": 1077,
-    "yearOverYearGrowth": -31.48,
+    "contributionsThisYear": 0,
+    "contributionsLastYear": 739,
+    "yearOverYearGrowth": -100,
     "mostProductiveMonth": {
       "month": "2024-08",
       "contributions": 191
     }
   },
   "contributionsCollection": {
-    "totalCommitContributions": 3771,
+    "totalCommitContributions": 3772,
     "restrictedContributionsCount": 738,
     "totalIssueContributions": 80,
     "totalRepositoryContributions": 67,
     "totalPullRequestContributions": 811,
     "totalPullRequestReviewContributions": 666,
     "contributionCalendar": {
-      "totalContributions": 6137,
+      "totalContributions": 6138,
       "weeks": [
         {
           "contributionDays": [
@@ -19587,8 +19595,20 @@
               "date": "2026-12-30"
             },
             {
-              "contributionCount": 0,
+              "contributionCount": 1,
               "date": "2026-12-31"
+            },
+            {
+              "contributionCount": 0,
+              "date": "2027-01-01"
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "contributionCount": 0,
+              "date": "2027-01-01"
             }
           ]
         }
@@ -19739,9 +19759,9 @@
   ],
   "closedIssues": 53,
   "openIssues": 27,
-  "fetchedAt": 1798744493348,
+  "fetchedAt": 1798830849131,
   "schemaVersion": 2,
-  "generatedAt": "2026-12-31T19:14:53.348Z",
+  "generatedAt": "2027-01-01T19:14:09.131Z",
   "profile": {
     "name": "Alexander Girke",
     "login": "alxgrk",
@@ -19757,15 +19777,15 @@
     "following": 12
   },
   "profileContributions": {
-    "totalContributions": 6137,
-    "totalCommitContributions": 3771,
+    "totalContributions": 6138,
+    "totalCommitContributions": 3772,
     "restrictedContributionsCount": 738,
     "totalIssueContributions": 80,
     "totalRepositoryContributions": 67,
     "totalPullRequestContributions": 811,
     "totalPullRequestReviewContributions": 666,
     "contributionCalendar": {
-      "totalContributions": 6137,
+      "totalContributions": 6138,
       "weeks": [
         {
           "contributionDays": [
@@ -38010,8 +38030,20 @@
               "date": "2026-12-30"
             },
             {
-              "contributionCount": 0,
+              "contributionCount": 1,
               "date": "2026-12-31"
+            },
+            {
+              "contributionCount": 0,
+              "date": "2027-01-01"
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "contributionCount": 0,
+              "date": "2027-01-01"
             }
           ]
         }
@@ -38019,11 +38051,11 @@
     },
     "stats": {
       "longestStreak": 760,
-      "currentStreak": 21,
+      "currentStreak": 22,
       "mostActiveDay": "Monday",
       "averagePerDay": 1.54,
       "averagePerWeek": 10.78,
-      "averagePerMonth": 46.21,
+      "averagePerMonth": 46.2,
       "monthlyBreakdown": [
         {
           "month": "2016-02",
@@ -38547,7 +38579,11 @@
         },
         {
           "month": "2026-12",
-          "contributions": 30
+          "contributions": 31
+        },
+        {
+          "month": "2027-01",
+          "contributions": 0
         }
       ],
       "yearlyBreakdown": [
@@ -38593,7 +38629,11 @@
         },
         {
           "year": "2026",
-          "contributions": 738
+          "contributions": 739
+        },
+        {
+          "year": "2027",
+          "contributions": 0
         }
       ],
       "peakDay": {
@@ -39147,7 +39187,7 @@
         "nameWithOwner": "alxgrk/stats",
         "owner": "alxgrk",
         "counts": {
-          "commits": 930,
+          "commits": 931,
           "issues": 0,
           "pullRequests": 0,
           "pullRequestReviews": 0,
@@ -39711,7 +39751,8 @@
       "complete": true,
       "yearsFetched": [
         "2025",
-        "2026"
+        "2026",
+        "2027"
       ],
       "yearsFromCache": [
         "2016",
@@ -39935,7 +39976,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 0
       },
-      "metadataFetchedAt": 1798744332708
+      "metadataFetchedAt": 1798830686753
     },
     {
       "id": "MDEwOlJlcG9zaXRvcnkxMzE1MzE5ODc=",
@@ -40072,7 +40113,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1798744333378
+      "metadataFetchedAt": 1798830687615
     },
     {
       "id": "MDEwOlJlcG9zaXRvcnkxODAzNDc4MTQ=",
@@ -40237,7 +40278,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 0
       },
-      "metadataFetchedAt": 1798744337291
+      "metadataFetchedAt": 1798830691392
     },
     {
       "id": "R_kgDOK3THvg",
@@ -41019,7 +41060,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 0
       },
-      "metadataFetchedAt": 1798744333378
+      "metadataFetchedAt": 1798830687615
     },
     {
       "id": "R_kgDOMKRbuA",
@@ -41355,7 +41396,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1798744332708
+      "metadataFetchedAt": 1798830686753
     },
     {
       "id": "R_kgDOG6_zeQ",
@@ -41941,7 +41982,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1798744333378
+      "metadataFetchedAt": 1798830687615
     },
     {
       "id": "MDEwOlJlcG9zaXRvcnkxODY0NzU2NzU=",
@@ -42170,8 +42211,8 @@
       "viewerPermission": "ADMIN",
       "createdAt": "2024-06-16T09:01:51Z",
       "updatedAt": "2026-11-11T19:01:03Z",
-      "pushedAt": "2026-12-30T23:22:31Z",
-      "defaultBranchOid": "123a0bbbc16b8865c20c12129bfdcf1122d45592",
+      "pushedAt": "2026-12-31T19:14:56Z",
+      "defaultBranchOid": "99c107fe7c5b7d22cd5d160573b5aa1d945fef27",
       "stars": 0,
       "forks": 0,
       "primaryLanguage": null,
@@ -42184,13 +42225,13 @@
         "owned"
       ],
       "contributionCounts": {
-        "commits": 726,
+        "commits": 727,
         "issues": 0,
         "pullRequests": 0,
         "pullRequestReviews": 0,
         "repositoryCreations": 0
       },
-      "metadataFetchedAt": 1798744333378
+      "metadataFetchedAt": 1798830687615
     },
     {
       "id": "MDEwOlJlcG9zaXRvcnkzMDkxNTA3MzE=",
@@ -42648,7 +42689,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 0
       },
-      "metadataFetchedAt": 1798744337291
+      "metadataFetchedAt": 1798830691392
     },
     {
       "id": "R_kgDOJWySOQ",
@@ -42840,7 +42881,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1798744333378
+      "metadataFetchedAt": 1798830687615
     },
     {
       "id": "MDEwOlJlcG9zaXRvcnk2NDE3MDkwMw==",
@@ -43733,7 +43774,7 @@
       "viewerPermission": "WRITE",
       "createdAt": "2019-06-21T18:56:02Z",
       "updatedAt": "2026-11-18T19:51:10Z",
-      "pushedAt": "2026-12-31T16:40:18Z",
+      "pushedAt": "2027-01-01T09:37:16Z",
       "defaultBranchOid": "caef6d6f4d8a5e53ff3fb769f4da18c73373c73e",
       "stars": 47,
       "forks": 22,
@@ -43818,7 +43859,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 0
       },
-      "metadataFetchedAt": 1798744337291
+      "metadataFetchedAt": 1798830691392
     },
     {
       "id": "R_kgDOVxfnjw",
@@ -44950,8 +44991,8 @@
       "viewerPermission": "READ",
       "createdAt": "2019-02-24T20:30:21Z",
       "updatedAt": "2026-12-02T01:50:09Z",
-      "pushedAt": "2026-12-31T04:59:28Z",
-      "defaultBranchOid": "26c17c1092c7ea1fd53b4543f784b842afd9552d",
+      "pushedAt": "2027-01-01T03:22:48Z",
+      "defaultBranchOid": "aaf88d345a804619bbfb97afa93e4a3ab8f02b7e",
       "stars": 156,
       "forks": 60,
       "primaryLanguage": "Go",
@@ -45000,7 +45041,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 0
       },
-      "metadataFetchedAt": 1798744332708
+      "metadataFetchedAt": 1798830686753
     },
     {
       "id": "R_kgDOLDT8hg",
@@ -45067,7 +45108,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 0
       },
-      "metadataFetchedAt": 1798744332708
+      "metadataFetchedAt": 1798830686753
     },
     {
       "id": "MDEwOlJlcG9zaXRvcnkxNTgyMzQ2MA==",
@@ -45193,7 +45234,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 0
       },
-      "metadataFetchedAt": 1798744333378
+      "metadataFetchedAt": 1798830687615
     },
     {
       "id": "R_kgDOS4dLxQ",
@@ -45249,7 +45290,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 0
       },
-      "metadataFetchedAt": 1798744333378
+      "metadataFetchedAt": 1798830687615
     },
     {
       "id": "MDEwOlJlcG9zaXRvcnkyNTgyMzAxNQ==",
@@ -49524,7 +49565,7 @@
         "pullRequestReviews": 2,
         "repositoryCreations": 0
       },
-      "metadataFetchedAt": 1798744333378
+      "metadataFetchedAt": 1798830687615
     }
   ],
   "repoMetrics": {
@@ -49970,17 +50011,17 @@
       }
     ],
     "contributorStats": {
-      "totalCommits": 1560,
-      "linesAdded": 2967223,
-      "linesDeleted": 1447510,
-      "linesOfCodeChanged": 4414733,
-      "reposCompleted": 166,
+      "totalCommits": 1561,
+      "linesAdded": 2967769,
+      "linesDeleted": 1448030,
+      "linesOfCodeChanged": 4415799,
+      "reposCompleted": 165,
       "reposPending": 0,
       "reposFailed": 0
     },
     "traffic": {
-      "repoViews": 2038,
-      "repoViewUniques": 1452,
+      "repoViews": 2080,
+      "repoViewUniques": 1469,
       "reposCompleted": 129,
       "reposPending": 0,
       "reposFailed": 70
@@ -49992,9 +50033,9 @@
       "archivedRepos": 17,
       "forkedRepos": 63,
       "originalRepos": 107,
-      "activeRepos": 41,
+      "activeRepos": 2,
       "reposWithStars": 58,
-      "reposCreatedThisYear": 10,
+      "reposCreatedThisYear": 0,
       "averageStarsPerRepo": 896.6
     },
     "computedStats": {
@@ -50004,9 +50045,9 @@
       "archivedRepos": 17,
       "forkedRepos": 63,
       "originalRepos": 107,
-      "activeRepos": 41,
+      "activeRepos": 2,
       "reposWithStars": 58,
-      "reposCreatedThisYear": 10,
+      "reposCreatedThisYear": 0,
       "averageStarsPerRepo": 896.6,
       "languageCount": 59,
       "primaryLanguage": "Java",
@@ -50015,62 +50056,62 @@
         {
           "languageName": "Java",
           "color": "#b07219",
-          "value": 127347166,
-          "percentage": 43.33
-        },
-        {
-          "languageName": "C",
-          "color": "#555555",
-          "value": 71786383,
-          "percentage": 24.42
-        },
-        {
-          "languageName": "TypeScript",
-          "color": "#3178c6",
-          "value": 37541289,
-          "percentage": 12.77
-        },
-        {
-          "languageName": "JavaScript",
-          "color": "#f1e05a",
-          "value": 12483187,
-          "percentage": 4.25
-        },
-        {
-          "languageName": "C++",
-          "color": "#f34b7d",
-          "value": 8890404,
-          "percentage": 3.02
-        },
-        {
-          "languageName": "Ruby",
-          "color": "#701516",
-          "value": 8392284,
-          "percentage": 2.86
+          "value": 3921692,
+          "percentage": 62.28
         },
         {
           "languageName": "Go",
           "color": "#00ADD8",
-          "value": 8109852,
-          "percentage": 2.76
+          "value": 1571433,
+          "percentage": 24.95
         },
         {
-          "languageName": "Shell",
-          "color": "#89e051",
-          "value": 3163784,
-          "percentage": 1.08
+          "languageName": "TypeSpec",
+          "color": "#4A3665",
+          "value": 415912,
+          "percentage": 6.6
         },
         {
-          "languageName": "HTML",
-          "color": "#e34c26",
-          "value": 2923504,
-          "percentage": 0.99
+          "languageName": "Kotlin",
+          "color": "#A97BFF",
+          "value": 212183,
+          "percentage": 3.37
         },
         {
-          "languageName": "Python",
-          "color": "#3572A5",
-          "value": 1759324,
-          "percentage": 0.6
+          "languageName": "JavaScript",
+          "color": "#f1e05a",
+          "value": 87612,
+          "percentage": 1.39
+        },
+        {
+          "languageName": "PLpgSQL",
+          "color": "#336790",
+          "value": 29617,
+          "percentage": 0.47
+        },
+        {
+          "languageName": "Makefile",
+          "color": "#427819",
+          "value": 22286,
+          "percentage": 0.35
+        },
+        {
+          "languageName": "TypeScript",
+          "color": "#3178c6",
+          "value": 14943,
+          "percentage": 0.24
+        },
+        {
+          "languageName": "CSS",
+          "color": "#663399",
+          "value": 10081,
+          "percentage": 0.16
+        },
+        {
+          "languageName": "Handlebars",
+          "color": "#f7931e",
+          "value": 5518,
+          "percentage": 0.09
         }
       ],
       "totalTopics": 186,
@@ -50344,9 +50385,9 @@
         "workflows",
         "zeebe"
       ],
-      "contributionsThisYear": 738,
-      "contributionsLastYear": 1077,
-      "yearOverYearGrowth": -31.48,
+      "contributionsThisYear": 0,
+      "contributionsLastYear": 739,
+      "yearOverYearGrowth": -100,
       "mostProductiveMonth": {
         "month": "2024-08",
         "contributions": 191
@@ -50357,8 +50398,8 @@
     "readmeSummary": {
       "name": "Alexander Girke",
       "username": "alxgrk",
-      "totalContributions": 6137,
-      "currentStreak": 21,
+      "totalContributions": 6138,
+      "currentStreak": 22,
       "longestStreak": 760,
       "topLanguages": [
         {
@@ -50394,8 +50435,8 @@
       ],
       "starsReceived": 32,
       "forksReceived": 6,
-      "activeRepos": 41,
-      "refreshedAt": "2026-12-31T19:14:53.348Z",
+      "activeRepos": 2,
+      "refreshedAt": "2027-01-01T19:14:09.131Z",
       "complete": false
     },
     "cards": [
@@ -50407,7 +50448,7 @@
       {
         "id": "current-streak",
         "label": "Current streak",
-        "value": "21 days"
+        "value": "22 days"
       },
       {
         "id": "languages",
@@ -50469,7 +50510,11 @@
       },
       {
         "period": "2026",
-        "contributions": 738
+        "contributions": 739
+      },
+      {
+        "period": "2027",
+        "contributions": 0
       }
     ],
     "highlights": [
@@ -50510,7 +50555,7 @@
           "id": "repositories",
           "title": "Repository footprint",
           "metric": 170,
-          "supportingText": "41 active this year"
+          "supportingText": "2 active this year"
         },
         {
           "id": "languages",
@@ -50529,22 +50574,22 @@
     "redactedOptionalMetrics": 0
   },
   "collectionStatus": {
-    "startedAt": 1798744330879,
-    "finishedAt": 1798744493348,
-    "durationMs": 162469,
+    "startedAt": 1798830685104,
+    "finishedAt": 1798830849131,
+    "durationMs": 164027,
     "coreComplete": true,
     "complete": false,
     "cache": {
       "stablePath": ".github-profile-stats/cache.json",
       "volatilePath": ".github-profile-stats/volatile-cache.json",
       "contributionYearsFromCache": 9,
-      "contributionYearsFetched": 2,
+      "contributionYearsFetched": 3,
       "repositoriesFromCache": 58,
       "repositoriesFetched": 19
     },
     "backfill": {
       "enabled": true,
-      "completedThisRun": 3,
+      "completedThisRun": 61,
       "pending": 0,
       "failedThisRun": 70,
       "skippedThisRun": 0
@@ -50552,226 +50597,226 @@
     "rateLimit": {
       "graphql": {
         "limit": 5000,
-        "remaining": 4993,
-        "used": 7,
-        "resetAt": "2026-12-31T20:12:11Z"
+        "remaining": 4989,
+        "used": 11,
+        "resetAt": "2027-01-01T20:11:25Z"
       },
       "rest": {
         "limit": 5000,
-        "remaining": 4987,
-        "used": 13,
-        "resetAt": "2026-12-31T20:12:26.000Z"
+        "remaining": 4705,
+        "used": 295,
+        "resetAt": "2027-01-01T20:11:40.000Z"
       }
     },
     "warnings": [
       "traffic thing-it/cordova-blur-app-privacy-screen returned 403; retrying in 1000ms",
       "traffic thing-it/marketing-site returned 403; retrying in 1000ms",
-      "traffic thing-it/marketing-site returned 403; retrying in 2000ms",
+      "traffic thing-it/thing-it-device-sonos returned 403; retrying in 1000ms",
       "traffic thing-it/cordova-blur-app-privacy-screen returned 403; retrying in 2000ms",
-      "traffic thing-it/cordova-plugin-deeplinks returned 403; retrying in 1000ms",
-      "traffic thing-it/cordova-plugin-deeplinks returned 403; retrying in 2000ms",
+      "traffic thing-it/marketing-site returned 403; retrying in 2000ms",
+      "traffic thing-it/thing-it-device-sonos returned 403; retrying in 2000ms",
       "traffic thing-it/marketing-site returned 403; retrying in 4000ms",
       "traffic thing-it/cordova-blur-app-privacy-screen returned 403; retrying in 4000ms",
-      "traffic thing-it/phonegap-plugin-push returned 403; retrying in 1000ms",
-      "traffic thing-it/phonegap-plugin-push returned 403; retrying in 2000ms",
-      "traffic thing-it/cordova-plugin-deeplinks returned 403; retrying in 4000ms",
-      "traffic thing-it/phonegap-plugin-push returned 403; retrying in 4000ms",
-      "traffic thing-it/cordova-plugin-localization-strings returned 403; retrying in 1000ms",
-      "traffic thing-it/cordova-plugin-secure-storage returned 403; retrying in 1000ms",
-      "traffic thing-it/cordova-plugin-localization-strings returned 403; retrying in 2000ms",
-      "traffic thing-it/cordova-plugin-secure-storage returned 403; retrying in 2000ms",
-      "traffic thing-it/cordova-plugin-lottie-splashscreen returned 403; retrying in 1000ms",
-      "traffic thing-it/cordova-plugin-lottie-splashscreen returned 403; retrying in 2000ms",
-      "traffic thing-it/cordova-plugin-localization-strings returned 403; retrying in 4000ms",
-      "traffic thing-it/cordova-plugin-secure-storage returned 403; retrying in 4000ms",
-      "traffic thing-it/xliffmerge returned 403; retrying in 1000ms",
-      "traffic thing-it/xliffmerge returned 403; retrying in 2000ms",
-      "traffic thing-it/cordova-plugin-lottie-splashscreen returned 403; retrying in 4000ms",
-      "traffic thing-it/xliffmerge returned 403; retrying in 4000ms",
-      "traffic thing-it/cordova-plugin-advanced-http returned 403; retrying in 1000ms",
-      "traffic thing-it/cordova-plugin-ionic-keyboard returned 403; retrying in 1000ms",
-      "traffic thing-it/cordova-plugin-advanced-http returned 403; retrying in 2000ms",
-      "traffic thing-it/cordova-plugin-ionic-keyboard returned 403; retrying in 2000ms",
-      "traffic thing-it/thing-it-device-sonos returned 403; retrying in 1000ms",
-      "traffic thing-it/thing-it-device-sonos returned 403; retrying in 2000ms",
-      "traffic thing-it/cordova-plugin-advanced-http returned 403; retrying in 4000ms",
-      "traffic thing-it/thing-it-device-hello-world returned 403; retrying in 1000ms",
-      "traffic thing-it/cordova-plugin-ionic-keyboard returned 403; retrying in 4000ms",
-      "traffic thing-it/thing-it-device-hello-world returned 403; retrying in 2000ms",
       "traffic thing-it/thing-it-device-sonos returned 403; retrying in 4000ms",
-      "traffic thing-it/thing-it-device-hello-world returned 403; retrying in 4000ms",
+      "traffic thing-it/thing-it-device-hello-world returned 403; retrying in 1000ms",
       "traffic thing-it/thing-it-device-art-net returned 403; retrying in 1000ms",
       "traffic thing-it/thing-it-device-yamaha returned 403; retrying in 1000ms",
+      "traffic thing-it/thing-it-device-hello-world returned 403; retrying in 2000ms",
       "traffic thing-it/thing-it-device-art-net returned 403; retrying in 2000ms",
       "traffic thing-it/thing-it-device-yamaha returned 403; retrying in 2000ms",
-      "traffic thing-it/thing-it-device-philips-hue returned 403; retrying in 1000ms",
-      "traffic thing-it/thing-it-device-philips-hue returned 403; retrying in 2000ms",
+      "traffic thing-it/thing-it-device-hello-world returned 403; retrying in 4000ms",
       "traffic thing-it/thing-it-device-art-net returned 403; retrying in 4000ms",
-      "traffic thing-it/thing-it-device-microcontroller returned 403; retrying in 1000ms",
       "traffic thing-it/thing-it-device-yamaha returned 403; retrying in 4000ms",
-      "traffic thing-it/thing-it-device-microcontroller returned 403; retrying in 2000ms",
-      "traffic thing-it/thing-it-device-philips-hue returned 403; retrying in 4000ms",
-      "traffic thing-it/thing-it-device-microcontroller returned 403; retrying in 4000ms",
+      "traffic thing-it/thing-it-device-philips-hue returned 403; retrying in 1000ms",
+      "traffic thing-it/thing-it-device-microcontroller returned 403; retrying in 1000ms",
       "traffic thing-it/thing-it-device-camera returned 403; retrying in 1000ms",
       "traffic thing-it/thing-it-device-ecobee returned 403; retrying in 1000ms",
+      "traffic thing-it/thing-it-device-microcontroller returned 403; retrying in 2000ms",
+      "traffic thing-it/thing-it-device-philips-hue returned 403; retrying in 2000ms",
       "traffic thing-it/thing-it-device-camera returned 403; retrying in 2000ms",
       "traffic thing-it/thing-it-device-ecobee returned 403; retrying in 2000ms",
-      "traffic thing-it/thing-it-device-safe-plug returned 403; retrying in 1000ms",
-      "traffic thing-it/thing-it-device-safe-plug returned 403; retrying in 2000ms",
+      "traffic thing-it/thing-it-device-microcontroller returned 403; retrying in 4000ms",
+      "traffic thing-it/thing-it-device-philips-hue returned 403; retrying in 4000ms",
       "traffic thing-it/thing-it-device-camera returned 403; retrying in 4000ms",
-      "traffic thing-it/thing-it-device-temperature-alert returned 403; retrying in 1000ms",
       "traffic thing-it/thing-it-device-ecobee returned 403; retrying in 4000ms",
-      "traffic thing-it/thing-it-device-temperature-alert returned 403; retrying in 2000ms",
-      "traffic thing-it/thing-it-device-safe-plug returned 403; retrying in 4000ms",
-      "traffic thing-it/thing-it-device-temperature-alert returned 403; retrying in 4000ms",
+      "traffic thing-it/thing-it-device-safe-plug returned 403; retrying in 1000ms",
+      "traffic thing-it/thing-it-device-temperature-alert returned 403; retrying in 1000ms",
       "traffic thing-it/thing-it-device-atlas-scientific returned 403; retrying in 1000ms",
       "traffic thing-it/thing-it-device-occupancy-sensor returned 403; retrying in 1000ms",
+      "traffic thing-it/thing-it-device-safe-plug returned 403; retrying in 2000ms",
+      "traffic thing-it/thing-it-device-temperature-alert returned 403; retrying in 2000ms",
       "traffic thing-it/thing-it-device-atlas-scientific returned 403; retrying in 2000ms",
       "traffic thing-it/thing-it-device-occupancy-sensor returned 403; retrying in 2000ms",
-      "traffic thing-it/thing-it-device-weather returned 403; retrying in 1000ms",
+      "traffic thing-it/thing-it-device-safe-plug returned 403; retrying in 4000ms",
+      "traffic thing-it/thing-it-device-temperature-alert returned 403; retrying in 4000ms",
       "traffic thing-it/thing-it-device-atlas-scientific returned 403; retrying in 4000ms",
-      "traffic thing-it/thing-it-device-weather returned 403; retrying in 2000ms",
       "traffic thing-it/thing-it-device-occupancy-sensor returned 403; retrying in 4000ms",
+      "traffic thing-it/thing-it-device-weather returned 403; retrying in 1000ms",
       "traffic thing-it/thing-it-device-xiaomi-smart-plant-monitor returned 403; retrying in 1000ms",
-      "traffic thing-it/thing-it-device-xiaomi-smart-plant-monitor returned 403; retrying in 2000ms",
-      "traffic thing-it/thing-it-device-weather returned 403; retrying in 4000ms",
-      "traffic thing-it/thing-it-device-xiaomi-smart-plant-monitor returned 403; retrying in 4000ms",
       "traffic thing-it/thing-it-device-test returned 403; retrying in 1000ms",
       "traffic thing-it/thing-it-device-ui returned 403; retrying in 1000ms",
+      "traffic thing-it/thing-it-device-weather returned 403; retrying in 2000ms",
+      "traffic thing-it/thing-it-device-xiaomi-smart-plant-monitor returned 403; retrying in 2000ms",
       "traffic thing-it/thing-it-device-test returned 403; retrying in 2000ms",
       "traffic thing-it/thing-it-device-ui returned 403; retrying in 2000ms",
-      "traffic thing-it/thing-it-device-ubisys returned 403; retrying in 1000ms",
+      "traffic thing-it/thing-it-device-weather returned 403; retrying in 4000ms",
+      "traffic thing-it/thing-it-device-xiaomi-smart-plant-monitor returned 403; retrying in 4000ms",
       "traffic thing-it/thing-it-device-test returned 403; retrying in 4000ms",
-      "traffic thing-it/thing-it-device-ubisys returned 403; retrying in 2000ms",
       "traffic thing-it/thing-it-device-ui returned 403; retrying in 4000ms",
-      "traffic thing-it/thing-it-device-google-ip returned 403; retrying in 1000ms",
-      "traffic thing-it/thing-it-device-google-ip returned 403; retrying in 2000ms",
-      "traffic thing-it/thing-it-device-ubisys returned 403; retrying in 4000ms",
-      "traffic thing-it/thing-it-device-google-ip returned 403; retrying in 4000ms",
+      "traffic thing-it/thing-it-device-ubisys returned 403; retrying in 1000ms",
       "traffic thing-it/thing-it-device-plant-probe returned 403; retrying in 1000ms",
+      "traffic thing-it/thing-it-device-google-ip returned 403; retrying in 1000ms",
       "traffic thing-it/thing-it-device-tado returned 403; retrying in 1000ms",
+      "traffic thing-it/thing-it-device-ubisys returned 403; retrying in 2000ms",
+      "traffic thing-it/thing-it-device-google-ip returned 403; retrying in 2000ms",
       "traffic thing-it/thing-it-device-plant-probe returned 403; retrying in 2000ms",
       "traffic thing-it/thing-it-device-tado returned 403; retrying in 2000ms",
-      "traffic thing-it/thing-it-device-enocean-locker returned 403; retrying in 1000ms",
+      "traffic thing-it/thing-it-device-ubisys returned 403; retrying in 4000ms",
+      "traffic thing-it/thing-it-device-google-ip returned 403; retrying in 4000ms",
       "traffic thing-it/thing-it-device-plant-probe returned 403; retrying in 4000ms",
       "traffic thing-it/thing-it-device-tado returned 403; retrying in 4000ms",
-      "traffic thing-it/thing-it-device-enocean-locker returned 403; retrying in 2000ms",
+      "traffic thing-it/thing-it-device-enocean-locker returned 403; retrying in 1000ms",
       "traffic thing-it/thing-it-device-locker-station returned 403; retrying in 1000ms",
+      "traffic thing-it/cordova-plugin-deeplinks returned 403; retrying in 1000ms",
+      "traffic thing-it/azure-activedirectory-library-for-cordova returned 403; retrying in 1000ms",
+      "traffic thing-it/thing-it-device-enocean-locker returned 403; retrying in 2000ms",
       "traffic thing-it/thing-it-device-locker-station returned 403; retrying in 2000ms",
+      "traffic thing-it/azure-activedirectory-library-for-cordova returned 403; retrying in 2000ms",
+      "traffic thing-it/cordova-plugin-deeplinks returned 403; retrying in 2000ms",
       "traffic thing-it/thing-it-device-enocean-locker returned 403; retrying in 4000ms",
       "traffic thing-it/thing-it-device-locker-station returned 403; retrying in 4000ms",
-      "traffic thing-it/azure-activedirectory-library-for-cordova returned 403; retrying in 1000ms",
-      "traffic thing-it/svg-pan-zoom returned 403; retrying in 1000ms",
-      "traffic thing-it/azure-activedirectory-library-for-cordova returned 403; retrying in 2000ms",
-      "traffic thing-it/svg-pan-zoom returned 403; retrying in 2000ms",
-      "traffic thing-it/thing-it-device-external-desk-occupancy returned 403; retrying in 1000ms",
       "traffic thing-it/azure-activedirectory-library-for-cordova returned 403; retrying in 4000ms",
+      "traffic thing-it/cordova-plugin-deeplinks returned 403; retrying in 4000ms",
+      "traffic thing-it/svg-pan-zoom returned 403; retrying in 1000ms",
+      "traffic thing-it/thing-it-device-external-desk-occupancy returned 403; retrying in 1000ms",
+      "traffic thing-it/phonegap-plugin-push returned 403; retrying in 1000ms",
+      "traffic thing-it/cordova-plugin-localization-strings returned 403; retrying in 1000ms",
+      "traffic thing-it/svg-pan-zoom returned 403; retrying in 2000ms",
+      "traffic thing-it/phonegap-plugin-push returned 403; retrying in 2000ms",
       "traffic thing-it/thing-it-device-external-desk-occupancy returned 403; retrying in 2000ms",
+      "traffic thing-it/cordova-plugin-localization-strings returned 403; retrying in 2000ms",
       "traffic thing-it/svg-pan-zoom returned 403; retrying in 4000ms",
-      "traffic thing-it/mocha-github-reporter returned 403; retrying in 1000ms",
-      "traffic thing-it/mocha-github-reporter returned 403; retrying in 2000ms",
+      "traffic thing-it/phonegap-plugin-push returned 403; retrying in 4000ms",
       "traffic thing-it/thing-it-device-external-desk-occupancy returned 403; retrying in 4000ms",
-      "traffic thing-it/mocha-github-reporter returned 403; retrying in 4000ms",
+      "traffic thing-it/cordova-plugin-localization-strings returned 403; retrying in 4000ms",
+      "traffic thing-it/mocha-github-reporter returned 403; retrying in 1000ms",
       "traffic thing-it/cordova-file-cache returned 403; retrying in 1000ms",
       "traffic thing-it/vecos-locker-fetcher returned 403; retrying in 1000ms",
-      "traffic thing-it/cordova-file-cache returned 403; retrying in 2000ms",
-      "traffic thing-it/vecos-locker-fetcher returned 403; retrying in 2000ms",
       "traffic thing-it/cordova-plugin-migrate-localstorage returned 403; retrying in 1000ms",
-      "traffic thing-it/cordova-file-cache returned 403; retrying in 4000ms",
-      "traffic thing-it/vecos-locker-fetcher returned 403; retrying in 4000ms",
+      "traffic thing-it/mocha-github-reporter returned 403; retrying in 2000ms",
+      "traffic thing-it/vecos-locker-fetcher returned 403; retrying in 2000ms",
+      "traffic thing-it/cordova-file-cache returned 403; retrying in 2000ms",
       "traffic thing-it/cordova-plugin-migrate-localstorage returned 403; retrying in 2000ms",
-      "traffic thing-it/thing-it-device-itach returned 403; retrying in 1000ms",
-      "traffic thing-it/thing-it-device-itach returned 403; retrying in 2000ms",
+      "traffic thing-it/mocha-github-reporter returned 403; retrying in 4000ms",
+      "traffic thing-it/vecos-locker-fetcher returned 403; retrying in 4000ms",
+      "traffic thing-it/cordova-file-cache returned 403; retrying in 4000ms",
       "traffic thing-it/cordova-plugin-migrate-localstorage returned 403; retrying in 4000ms",
-      "traffic thing-it/thing-it-device-itach returned 403; retrying in 4000ms",
+      "traffic thing-it/thing-it-device-itach returned 403; retrying in 1000ms",
       "traffic thing-it/thing-it-device-ti-sensortag returned 403; retrying in 1000ms",
-      "traffic thing-it/superlance returned 403; retrying in 1000ms",
+      "traffic thing-it/cordova-plugin-secure-storage returned 403; retrying in 1000ms",
+      "traffic thing-it/cordova-plugin-lottie-splashscreen returned 403; retrying in 1000ms",
       "traffic thing-it/thing-it-device-ti-sensortag returned 403; retrying in 2000ms",
-      "traffic thing-it/superlance returned 403; retrying in 2000ms",
-      "traffic thing-it/lambda-cloudwatch-slack returned 403; retrying in 1000ms",
+      "traffic thing-it/thing-it-device-itach returned 403; retrying in 2000ms",
+      "traffic thing-it/cordova-plugin-secure-storage returned 403; retrying in 2000ms",
+      "traffic thing-it/cordova-plugin-lottie-splashscreen returned 403; retrying in 2000ms",
       "traffic thing-it/thing-it-device-ti-sensortag returned 403; retrying in 4000ms",
-      "traffic thing-it/lambda-cloudwatch-slack returned 403; retrying in 2000ms",
-      "traffic thing-it/superlance returned 403; retrying in 4000ms",
+      "traffic thing-it/thing-it-device-itach returned 403; retrying in 4000ms",
+      "traffic thing-it/cordova-plugin-secure-storage returned 403; retrying in 4000ms",
+      "traffic thing-it/cordova-plugin-lottie-splashscreen returned 403; retrying in 4000ms",
+      "traffic thing-it/superlance returned 403; retrying in 1000ms",
+      "traffic thing-it/lambda-cloudwatch-slack returned 403; retrying in 1000ms",
       "traffic thing-it/phonegap-mobile-accessibility returned 403; retrying in 1000ms",
+      "traffic thing-it/phonegap-plugin-barcodescanner returned 403; retrying in 1000ms",
+      "traffic thing-it/superlance returned 403; retrying in 2000ms",
+      "traffic thing-it/lambda-cloudwatch-slack returned 403; retrying in 2000ms",
       "traffic thing-it/phonegap-mobile-accessibility returned 403; retrying in 2000ms",
+      "traffic thing-it/phonegap-plugin-barcodescanner returned 403; retrying in 2000ms",
+      "traffic thing-it/superlance returned 403; retrying in 4000ms",
       "traffic thing-it/lambda-cloudwatch-slack returned 403; retrying in 4000ms",
       "traffic thing-it/phonegap-mobile-accessibility returned 403; retrying in 4000ms",
-      "traffic thing-it/phonegap-plugin-barcodescanner returned 403; retrying in 1000ms",
-      "traffic thing-it/cordova-plugin-local-notifications returned 403; retrying in 1000ms",
-      "traffic thing-it/phonegap-plugin-barcodescanner returned 403; retrying in 2000ms",
-      "traffic thing-it/cordova-plugin-local-notifications returned 403; retrying in 2000ms",
-      "traffic thing-it/cordova-plugin-inappbrowser returned 403; retrying in 1000ms",
       "traffic thing-it/phonegap-plugin-barcodescanner returned 403; retrying in 4000ms",
-      "traffic thing-it/cordova-plugin-inappbrowser returned 403; retrying in 2000ms",
-      "traffic thing-it/cordova-plugin-local-notifications returned 403; retrying in 4000ms",
+      "traffic thing-it/cordova-plugin-local-notifications returned 403; retrying in 1000ms",
+      "traffic thing-it/cordova-plugin-inappbrowser returned 403; retrying in 1000ms",
       "traffic thing-it/ngx-log-monitor returned 403; retrying in 1000ms",
+      "traffic thing-it/xliffmerge returned 403; retrying in 1000ms",
+      "traffic thing-it/cordova-plugin-local-notifications returned 403; retrying in 2000ms",
+      "traffic thing-it/cordova-plugin-inappbrowser returned 403; retrying in 2000ms",
       "traffic thing-it/ngx-log-monitor returned 403; retrying in 2000ms",
+      "traffic thing-it/xliffmerge returned 403; retrying in 2000ms",
+      "traffic thing-it/cordova-plugin-local-notifications returned 403; retrying in 4000ms",
       "traffic thing-it/cordova-plugin-inappbrowser returned 403; retrying in 4000ms",
       "traffic thing-it/ngx-log-monitor returned 403; retrying in 4000ms",
+      "traffic thing-it/xliffmerge returned 403; retrying in 4000ms",
       "traffic thing-it/cordova-plugin-camera returned 403; retrying in 1000ms",
       "traffic thing-it/cordova-plugin-ionic-webview returned 403; retrying in 1000ms",
-      "traffic thing-it/cordova-plugin-camera returned 403; retrying in 2000ms",
-      "traffic thing-it/cordova-plugin-ionic-webview returned 403; retrying in 2000ms",
       "traffic thing-it/cordova-plugin-badge returned 403; retrying in 1000ms",
-      "traffic thing-it/cordova-plugin-camera returned 403; retrying in 4000ms",
-      "traffic thing-it/cordova-plugin-badge returned 403; retrying in 2000ms",
-      "traffic thing-it/cordova-plugin-ionic-webview returned 403; retrying in 4000ms",
       "traffic thing-it/angular returned 403; retrying in 1000ms",
+      "traffic thing-it/cordova-plugin-ionic-webview returned 403; retrying in 2000ms",
+      "traffic thing-it/cordova-plugin-camera returned 403; retrying in 2000ms",
+      "traffic thing-it/cordova-plugin-badge returned 403; retrying in 2000ms",
       "traffic thing-it/angular returned 403; retrying in 2000ms",
+      "traffic thing-it/cordova-plugin-ionic-webview returned 403; retrying in 4000ms",
+      "traffic thing-it/cordova-plugin-camera returned 403; retrying in 4000ms",
       "traffic thing-it/cordova-plugin-badge returned 403; retrying in 4000ms",
       "traffic thing-it/angular returned 403; retrying in 4000ms",
       "traffic thing-it/cordova-android returned 403; retrying in 1000ms",
       "traffic thing-it/photoviewer returned 403; retrying in 1000ms",
+      "traffic thing-it/hull returned 403; retrying in 1000ms",
+      "traffic thing-it/ng-drag-drop returned 403; retrying in 1000ms",
       "traffic thing-it/cordova-android returned 403; retrying in 2000ms",
       "traffic thing-it/photoviewer returned 403; retrying in 2000ms",
-      "traffic thing-it/hull returned 403; retrying in 1000ms",
-      "traffic thing-it/photoviewer returned 403; retrying in 4000ms",
       "traffic thing-it/hull returned 403; retrying in 2000ms",
-      "traffic thing-it/cordova-android returned 403; retrying in 4000ms",
-      "traffic thing-it/ng-drag-drop returned 403; retrying in 1000ms",
       "traffic thing-it/ng-drag-drop returned 403; retrying in 2000ms",
+      "traffic thing-it/cordova-android returned 403; retrying in 4000ms",
+      "traffic thing-it/photoviewer returned 403; retrying in 4000ms",
       "traffic thing-it/hull returned 403; retrying in 4000ms",
       "traffic thing-it/ng-drag-drop returned 403; retrying in 4000ms",
       "traffic thing-it/redux-store returned 403; retrying in 1000ms",
       "traffic thing-it/cordova-plugin-safariviewcontroller returned 403; retrying in 1000ms",
+      "traffic thing-it/cordova-diagnostic-plugin returned 403; retrying in 1000ms",
+      "traffic thing-it/cordova-plugin-advanced-http returned 403; retrying in 1000ms",
       "traffic thing-it/redux-store returned 403; retrying in 2000ms",
       "traffic thing-it/cordova-plugin-safariviewcontroller returned 403; retrying in 2000ms",
-      "traffic thing-it/cordova-diagnostic-plugin returned 403; retrying in 1000ms",
-      "traffic thing-it/redux-store returned 403; retrying in 4000ms",
       "traffic thing-it/cordova-diagnostic-plugin returned 403; retrying in 2000ms",
+      "traffic thing-it/cordova-plugin-advanced-http returned 403; retrying in 2000ms",
+      "traffic thing-it/redux-store returned 403; retrying in 4000ms",
       "traffic thing-it/cordova-plugin-safariviewcontroller returned 403; retrying in 4000ms",
-      "traffic thing-it/thing-it-device-halytech returned 403; retrying in 1000ms",
-      "traffic thing-it/thing-it-device-halytech returned 403; retrying in 2000ms",
       "traffic thing-it/cordova-diagnostic-plugin returned 403; retrying in 4000ms",
-      "traffic thing-it/thing-it-device-halytech returned 403; retrying in 4000ms",
+      "traffic thing-it/cordova-plugin-advanced-http returned 403; retrying in 4000ms",
+      "traffic thing-it/cordova-plugin-ionic-keyboard returned 403; retrying in 1000ms",
+      "traffic thing-it/thing-it-device-halytech returned 403; retrying in 1000ms",
       "traffic thing-it/data-utils returned 403; retrying in 1000ms",
       "traffic thing-it/wicked.portal-auth returned 403; retrying in 1000ms",
+      "traffic thing-it/cordova-plugin-ionic-keyboard returned 403; retrying in 2000ms",
       "traffic thing-it/data-utils returned 403; retrying in 2000ms",
+      "traffic thing-it/thing-it-device-halytech returned 403; retrying in 2000ms",
       "traffic thing-it/wicked.portal-auth returned 403; retrying in 2000ms",
-      "traffic thing-it/wicked.node-sdk returned 403; retrying in 1000ms",
+      "traffic thing-it/cordova-plugin-ionic-keyboard returned 403; retrying in 4000ms",
       "traffic thing-it/data-utils returned 403; retrying in 4000ms",
-      "traffic thing-it/wicked.node-sdk returned 403; retrying in 2000ms",
-      "traffic thing-it/integrate-meta-dependencies returned 403; retrying in 1000ms",
+      "traffic thing-it/thing-it-device-halytech returned 403; retrying in 4000ms",
       "traffic thing-it/wicked.portal-auth returned 403; retrying in 4000ms",
-      "traffic thing-it/integrate-meta-dependencies returned 403; retrying in 2000ms",
-      "traffic thing-it/wicked.node-sdk returned 403; retrying in 4000ms",
-      "traffic thing-it/integrate-meta-dependencies returned 403; retrying in 4000ms",
+      "traffic thing-it/wicked.node-sdk returned 403; retrying in 1000ms",
+      "traffic thing-it/integrate-meta-dependencies returned 403; retrying in 1000ms",
       "traffic thing-it/meta returned 403; retrying in 1000ms",
       "traffic thing-it/thing-it-server-nginx returned 403; retrying in 1000ms",
+      "traffic thing-it/wicked.node-sdk returned 403; retrying in 2000ms",
+      "traffic thing-it/integrate-meta-dependencies returned 403; retrying in 2000ms",
       "traffic thing-it/meta returned 403; retrying in 2000ms",
       "traffic thing-it/thing-it-server-nginx returned 403; retrying in 2000ms",
-      "traffic thing-it/cordova-plugin-photo-viewer returned 403; retrying in 1000ms",
+      "traffic thing-it/wicked.node-sdk returned 403; retrying in 4000ms",
+      "traffic thing-it/integrate-meta-dependencies returned 403; retrying in 4000ms",
       "traffic thing-it/meta returned 403; retrying in 4000ms",
-      "traffic thing-it/cordova-plugin-photo-viewer returned 403; retrying in 2000ms",
       "traffic thing-it/thing-it-server-nginx returned 403; retrying in 4000ms",
+      "traffic thing-it/cordova-plugin-photo-viewer returned 403; retrying in 1000ms",
       "traffic thing-it/fastclick returned 403; retrying in 1000ms",
-      "traffic thing-it/fastclick returned 403; retrying in 2000ms",
-      "traffic thing-it/cordova-plugin-photo-viewer returned 403; retrying in 4000ms",
       "traffic thing-it/markdown-to-html-pipe returned 403; retrying in 1000ms",
-      "traffic thing-it/fastclick returned 403; retrying in 4000ms",
       "traffic thing-it/imply-iframe-examples returned 403; retrying in 1000ms",
+      "traffic thing-it/cordova-plugin-photo-viewer returned 403; retrying in 2000ms",
+      "traffic thing-it/fastclick returned 403; retrying in 2000ms",
       "traffic thing-it/markdown-to-html-pipe returned 403; retrying in 2000ms",
       "traffic thing-it/imply-iframe-examples returned 403; retrying in 2000ms",
+      "traffic thing-it/cordova-plugin-photo-viewer returned 403; retrying in 4000ms",
+      "traffic thing-it/fastclick returned 403; retrying in 4000ms",
       "traffic thing-it/markdown-to-html-pipe returned 403; retrying in 4000ms",
       "traffic thing-it/imply-iframe-examples returned 403; retrying in 4000ms",
       "Private repository details redacted: 4 repositories",
@@ -50790,12 +50835,12 @@
     "twitterUsername": null,
     "websiteUrl": null,
     "createdAt": "2016-02-13T14:47:28Z",
-    "repoViews": 2038,
-    "linesOfCodeChanged": 4414733,
-    "linesAdded": 2967223,
-    "linesDeleted": 1447510,
-    "commitCount": 1560,
-    "totalCommits": 3771,
+    "repoViews": 2080,
+    "linesOfCodeChanged": 4415799,
+    "linesAdded": 2967769,
+    "linesDeleted": 1448030,
+    "commitCount": 1561,
+    "totalCommits": 3772,
     "totalPullRequests": 83,
     "totalPullRequestReviews": 666,
     "codeByteTotal": 434479952,
@@ -51163,14 +51208,14 @@
     "repositoriesContributedTo": 3,
     "discussionsStarted": 0,
     "discussionsAnswered": 0,
-    "totalContributions": 6137,
+    "totalContributions": 6138,
     "contributionStats": {
       "longestStreak": 760,
-      "currentStreak": 21,
+      "currentStreak": 22,
       "mostActiveDay": "Monday",
       "averagePerDay": 1.54,
       "averagePerWeek": 10.78,
-      "averagePerMonth": 46.21,
+      "averagePerMonth": 46.2,
       "monthlyBreakdown": [
         {
           "month": "2016-02",
@@ -51694,7 +51739,11 @@
         },
         {
           "month": "2026-12",
-          "contributions": 30
+          "contributions": 31
+        },
+        {
+          "month": "2027-01",
+          "contributions": 0
         }
       ],
       "yearlyBreakdown": [
@@ -51740,7 +51789,11 @@
         },
         {
           "year": "2026",
-          "contributions": 738
+          "contributions": 739
+        },
+        {
+          "year": "2027",
+          "contributions": 0
         }
       ],
       "peakDay": {
@@ -51755,9 +51808,9 @@
       "archivedRepos": 17,
       "forkedRepos": 63,
       "originalRepos": 107,
-      "activeRepos": 41,
+      "activeRepos": 2,
       "reposWithStars": 58,
-      "reposCreatedThisYear": 10,
+      "reposCreatedThisYear": 0,
       "averageStarsPerRepo": 896.6
     },
     "computedStats": {
@@ -51767,9 +51820,9 @@
       "archivedRepos": 17,
       "forkedRepos": 63,
       "originalRepos": 107,
-      "activeRepos": 41,
+      "activeRepos": 2,
       "reposWithStars": 58,
-      "reposCreatedThisYear": 10,
+      "reposCreatedThisYear": 0,
       "averageStarsPerRepo": 896.6,
       "languageCount": 59,
       "primaryLanguage": "Java",
@@ -51778,62 +51831,62 @@
         {
           "languageName": "Java",
           "color": "#b07219",
-          "value": 127347166,
-          "percentage": 43.33
-        },
-        {
-          "languageName": "C",
-          "color": "#555555",
-          "value": 71786383,
-          "percentage": 24.42
-        },
-        {
-          "languageName": "TypeScript",
-          "color": "#3178c6",
-          "value": 37541289,
-          "percentage": 12.77
-        },
-        {
-          "languageName": "JavaScript",
-          "color": "#f1e05a",
-          "value": 12483187,
-          "percentage": 4.25
-        },
-        {
-          "languageName": "C++",
-          "color": "#f34b7d",
-          "value": 8890404,
-          "percentage": 3.02
-        },
-        {
-          "languageName": "Ruby",
-          "color": "#701516",
-          "value": 8392284,
-          "percentage": 2.86
+          "value": 3921692,
+          "percentage": 62.28
         },
         {
           "languageName": "Go",
           "color": "#00ADD8",
-          "value": 8109852,
-          "percentage": 2.76
+          "value": 1571433,
+          "percentage": 24.95
         },
         {
-          "languageName": "Shell",
-          "color": "#89e051",
-          "value": 3163784,
-          "percentage": 1.08
+          "languageName": "TypeSpec",
+          "color": "#4A3665",
+          "value": 415912,
+          "percentage": 6.6
         },
         {
-          "languageName": "HTML",
-          "color": "#e34c26",
-          "value": 2923504,
-          "percentage": 0.99
+          "languageName": "Kotlin",
+          "color": "#A97BFF",
+          "value": 212183,
+          "percentage": 3.37
         },
         {
-          "languageName": "Python",
-          "color": "#3572A5",
-          "value": 1759324,
-          "percentage": 0.6
+          "languageName": "JavaScript",
+          "color": "#f1e05a",
+          "value": 87612,
+          "percentage": 1.39
+        },
+        {
+          "languageName": "PLpgSQL",
+          "color": "#336790",
+          "value": 29617,
+          "percentage": 0.47
+        },
+        {
+          "languageName": "Makefile",
+          "color": "#427819",
+          "value": 22286,
+          "percentage": 0.35
+        },
+        {
+          "languageName": "TypeScript",
+          "color": "#3178c6",
+          "value": 14943,
+          "percentage": 0.24
+        },
+        {
+          "languageName": "CSS",
+          "color": "#663399",
+          "value": 10081,
+          "percentage": 0.16
+        },
+        {
+          "languageName": "Handlebars",
+          "color": "#f7931e",
+          "value": 5518,
+          "percentage": 0.09
         }
       ],
       "totalTopics": 186,
@@ -52107,23 +52160,23 @@
         "workflows",
         "zeebe"
       ],
-      "contributionsThisYear": 738,
-      "contributionsLastYear": 1077,
-      "yearOverYearGrowth": -31.48,
+      "contributionsThisYear": 0,
+      "contributionsLastYear": 739,
+      "yearOverYearGrowth": -100,
       "mostProductiveMonth": {
         "month": "2024-08",
         "contributions": 191
       }
     },
     "contributionsCollection": {
-      "totalCommitContributions": 3771,
+      "totalCommitContributions": 3772,
       "restrictedContributionsCount": 738,
       "totalIssueContributions": 80,
       "totalRepositoryContributions": 67,
       "totalPullRequestContributions": 811,
       "totalPullRequestReviewContributions": 666,
       "contributionCalendar": {
-        "totalContributions": 6137,
+        "totalContributions": 6138,
         "weeks": [
           {
             "contributionDays": [
@@ -70368,8 +70421,20 @@
                 "date": "2026-12-30"
               },
               {
-                "contributionCount": 0,
+                "contributionCount": 1,
                 "date": "2026-12-31"
+              },
+              {
+                "contributionCount": 0,
+                "date": "2027-01-01"
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "date": "2027-01-01"
               }
             ]
           }
@@ -70520,6 +70585,6 @@
     ],
     "closedIssues": 53,
     "openIssues": 27,
-    "fetchedAt": 1798744493348
+    "fetchedAt": 1798830849131
   }
 }
